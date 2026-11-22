@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-21",
+  "updated": "2026-11-22",
   "season": 2026,
   "afterRound": 21,
   "races": {
@@ -662,6 +662,39 @@
           "status": "Finished"
         }
       ]
+    },
+    "las-vegas-2026": {
+      "round": 21,
+      "apiRound": 21,
+      "podium": [
+        {
+          "position": 1,
+          "driver": "Max Verstappen",
+          "code": "VER",
+          "number": "3",
+          "team": "Red Bull",
+          "time": "1:27:39.624",
+          "status": "Finished"
+        },
+        {
+          "position": 2,
+          "driver": "Lando Norris",
+          "code": "NOR",
+          "number": "1",
+          "team": "McLaren",
+          "time": "+0.639",
+          "status": "Finished"
+        },
+        {
+          "position": 3,
+          "driver": "Oscar Piastri",
+          "code": "PIA",
+          "number": "81",
+          "team": "McLaren",
+          "time": "+1.529",
+          "status": "Finished"
+        }
+      ]
     }
   },
   "driverStandings": [
@@ -671,7 +704,7 @@
       "code": "ANT",
       "number": "12",
       "team": "Mercedes",
-      "points": 390,
+      "points": 402,
       "wins": 9
     },
     {
@@ -680,44 +713,44 @@
       "code": "VER",
       "number": "3",
       "team": "Red Bull",
-      "points": 279,
-      "wins": 3
+      "points": 304,
+      "wins": 4
     },
     {
       "position": 3,
-      "driver": "George Russell",
-      "code": "RUS",
-      "number": "63",
-      "team": "Mercedes",
-      "points": 262,
-      "wins": 3
-    },
-    {
-      "position": 4,
       "driver": "Lewis Hamilton",
       "code": "HAM",
       "number": "44",
       "team": "Ferrari",
-      "points": 261,
+      "points": 267,
       "wins": 1
+    },
+    {
+      "position": 4,
+      "driver": "George Russell",
+      "code": "RUS",
+      "number": "63",
+      "team": "Mercedes",
+      "points": 264,
+      "wins": 3
     },
     {
       "position": 5,
-      "driver": "Charles Leclerc",
-      "code": "LEC",
-      "number": "16",
-      "team": "Ferrari",
-      "points": 249,
-      "wins": 1
-    },
-    {
-      "position": 6,
       "driver": "Lando Norris",
       "code": "NOR",
       "number": "1",
       "team": "McLaren",
-      "points": 246,
+      "points": 264,
       "wins": 3
+    },
+    {
+      "position": 6,
+      "driver": "Charles Leclerc",
+      "code": "LEC",
+      "number": "16",
+      "team": "Ferrari",
+      "points": 250,
+      "wins": 1
     },
     {
       "position": 7,
@@ -725,7 +758,7 @@
       "code": "PIA",
       "number": "81",
       "team": "McLaren",
-      "points": 152,
+      "points": 167,
       "wins": 0
     },
     {
@@ -752,7 +785,7 @@
       "code": "GAS",
       "number": "10",
       "team": "Alpine F1 Team",
-      "points": 42,
+      "points": 52,
       "wins": 0
     },
     {
@@ -770,7 +803,7 @@
       "code": "COL",
       "number": "43",
       "team": "Alpine F1 Team",
-      "points": 27,
+      "points": 35,
       "wins": 0
     },
     {
@@ -802,6 +835,15 @@
     },
     {
       "position": 16,
+      "driver": "Carlos Sainz",
+      "code": "SAI",
+      "number": "55",
+      "team": "Williams",
+      "points": 11,
+      "wins": 0
+    },
+    {
+      "position": 17,
       "driver": "Esteban Ocon",
       "code": "OCO",
       "number": "31",
@@ -810,20 +852,11 @@
       "wins": 0
     },
     {
-      "position": 17,
+      "position": 18,
       "driver": "Fernando Alonso",
       "code": "ALO",
       "number": "14",
       "team": "Aston Martin",
-      "points": 7,
-      "wins": 0
-    },
-    {
-      "position": 18,
-      "driver": "Carlos Sainz",
-      "code": "SAI",
-      "number": "55",
-      "team": "Williams",
       "points": 7,
       "wins": 0
     },
@@ -895,25 +928,25 @@
     {
       "position": 1,
       "team": "Mercedes",
-      "points": 652,
+      "points": 666,
       "wins": 12
     },
     {
       "position": 2,
       "team": "Ferrari",
-      "points": 510,
+      "points": 517,
       "wins": 2
     },
     {
       "position": 3,
       "team": "Red Bull",
-      "points": 415,
-      "wins": 3
+      "points": 440,
+      "wins": 4
     },
     {
       "position": 4,
       "team": "McLaren",
-      "points": 398,
+      "points": 431,
       "wins": 3
     },
     {
@@ -925,7 +958,7 @@
     {
       "position": 6,
       "team": "Alpine F1 Team",
-      "points": 69,
+      "points": 87,
       "wins": 0
     },
     {
@@ -943,7 +976,7 @@
     {
       "position": 9,
       "team": "Williams",
-      "points": 12,
+      "points": 16,
       "wins": 0
     },
     {
