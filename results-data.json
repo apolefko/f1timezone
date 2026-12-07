@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "season": 2026,
   "afterRound": 23,
   "races": {
@@ -728,6 +728,39 @@
           "status": "Finished"
         }
       ]
+    },
+    "abu-dhabi-2026": {
+      "round": 23,
+      "apiRound": 23,
+      "podium": [
+        {
+          "position": 1,
+          "driver": "Max Verstappen",
+          "code": "VER",
+          "number": "3",
+          "team": "Red Bull",
+          "time": "1:27:36.635",
+          "status": "Finished"
+        },
+        {
+          "position": 2,
+          "driver": "Oscar Piastri",
+          "code": "PIA",
+          "number": "81",
+          "team": "McLaren",
+          "time": "+1.672",
+          "status": "Finished"
+        },
+        {
+          "position": 3,
+          "driver": "Andrea Kimi Antonelli",
+          "code": "ANT",
+          "number": "12",
+          "team": "Mercedes",
+          "time": "+2.315",
+          "status": "Finished"
+        }
+      ]
     }
   },
   "driverStandings": [
@@ -737,7 +770,7 @@
       "code": "ANT",
       "number": "12",
       "team": "Mercedes",
-      "points": 427,
+      "points": 442,
       "wins": 10
     },
     {
@@ -746,8 +779,8 @@
       "code": "VER",
       "number": "3",
       "team": "Red Bull",
-      "points": 316,
-      "wins": 4
+      "points": 341,
+      "wins": 5
     },
     {
       "position": 3,
@@ -755,26 +788,26 @@
       "code": "RUS",
       "number": "63",
       "team": "Mercedes",
-      "points": 282,
+      "points": 292,
       "wins": 3
     },
     {
       "position": 4,
-      "driver": "Lewis Hamilton",
-      "code": "HAM",
-      "number": "44",
-      "team": "Ferrari",
-      "points": 275,
-      "wins": 1
-    },
-    {
-      "position": 5,
       "driver": "Lando Norris",
       "code": "NOR",
       "number": "1",
       "team": "McLaren",
-      "points": 274,
+      "points": 286,
       "wins": 3
+    },
+    {
+      "position": 5,
+      "driver": "Lewis Hamilton",
+      "code": "HAM",
+      "number": "44",
+      "team": "Ferrari",
+      "points": 283,
+      "wins": 1
     },
     {
       "position": 6,
@@ -782,7 +815,7 @@
       "code": "LEC",
       "number": "16",
       "team": "Ferrari",
-      "points": 256,
+      "points": 262,
       "wins": 1
     },
     {
@@ -791,7 +824,7 @@
       "code": "PIA",
       "number": "81",
       "team": "McLaren",
-      "points": 182,
+      "points": 200,
       "wins": 0
     },
     {
@@ -800,7 +833,7 @@
       "code": "HAD",
       "number": "6",
       "team": "Red Bull",
-      "points": 126,
+      "points": 130,
       "wins": 0
     },
     {
@@ -818,7 +851,7 @@
       "code": "GAS",
       "number": "10",
       "team": "Alpine F1 Team",
-      "points": 52,
+      "points": 54,
       "wins": 0
     },
     {
@@ -845,7 +878,7 @@
       "code": "BEA",
       "number": "87",
       "team": "Haas F1 Team",
-      "points": 23,
+      "points": 24,
       "wins": 0
     },
     {
@@ -961,26 +994,26 @@
     {
       "position": 1,
       "team": "Mercedes",
-      "points": 709,
+      "points": 734,
       "wins": 13
     },
     {
       "position": 2,
       "team": "Ferrari",
-      "points": 531,
+      "points": 545,
       "wins": 2
     },
     {
       "position": 3,
-      "team": "Red Bull",
-      "points": 456,
-      "wins": 4
+      "team": "McLaren",
+      "points": 486,
+      "wins": 3
     },
     {
       "position": 4,
-      "team": "McLaren",
-      "points": 456,
-      "wins": 3
+      "team": "Red Bull",
+      "points": 485,
+      "wins": 5
     },
     {
       "position": 5,
@@ -991,13 +1024,13 @@
     {
       "position": 6,
       "team": "Alpine F1 Team",
-      "points": 87,
+      "points": 89,
       "wins": 0
     },
     {
       "position": 7,
       "team": "Haas F1 Team",
-      "points": 31,
+      "points": 32,
       "wins": 0
     },
     {
